@@ -1,0 +1,245 @@
+{
+  "bert-base-multilingual-cased": {
+    "ai": {
+      "precision": 0.8800557880055788,
+      "recall": 0.6505154639175258,
+      "f1-score": 0.7480735032602253,
+      "support": 1940.0
+    },
+    "human": {
+      "precision": 0.4134948096885813,
+      "recall": 0.7353846153846154,
+      "f1-score": 0.5293466223698782,
+      "support": 650.0
+    },
+    "accuracy": 0.6718146718146718,
+    "macro avg": {
+      "precision": 0.6467752988470801,
+      "recall": 0.6929500396510706,
+      "f1-score": 0.6387100628150517,
+      "support": 2590.0
+    },
+    "weighted avg": {
+      "precision": 0.7629651949916605,
+      "recall": 0.6718146718146718,
+      "f1-score": 0.6931806567047327,
+      "support": 2590.0
+    }
+  },
+  "RoBERTa-large-OpenAI-detector": {
+    "ai": {
+      "precision": 0.8631333721607455,
+      "recall": 0.7639175257731958,
+      "f1-score": 0.8105004101722724,
+      "support": 1940.0
+    },
+    "human": {
+      "precision": 0.4753722794959908,
+      "recall": 0.6384615384615384,
+      "f1-score": 0.5449770190413658,
+      "support": 650.0
+    },
+    "accuracy": 0.7324324324324324,
+    "macro avg": {
+      "precision": 0.6692528258283681,
+      "recall": 0.7011895321173671,
+      "f1-score": 0.677738714606819,
+      "support": 2590.0
+    },
+    "weighted avg": {
+      "precision": 0.7658188122255754,
+      "recall": 0.7324324324324324,
+      "f1-score": 0.7438632656799599,
+      "support": 2590.0
+    }
+  },
+  "openai-community/gpt2-medium": {
+    "ai": {
+      "precision": 0.8882428940568475,
+      "recall": 0.7087628865979382,
+      "f1-score": 0.7884174311926605,
+      "support": 1940.0
+    },
+    "human": {
+      "precision": 0.45777351247600767,
+      "recall": 0.7338461538461538,
+      "f1-score": 0.5638297872340425,
+      "support": 650.0
+    },
+    "accuracy": 0.715057915057915,
+    "macro avg": {
+      "precision": 0.6730082032664276,
+      "recall": 0.721304520222046,
+      "f1-score": 0.6761236092133516,
+      "support": 2590.0
+    },
+    "weighted avg": {
+      "precision": 0.7802100376755556,
+      "recall": 0.715057915057915,
+      "f1-score": 0.7320537367628915,
+      "support": 2590.0
+    }
+  },
+  "google/electra-large-discriminator": {
+    "ai": {
+      "precision": 0.8384810126582278,
+      "recall": 0.8536082474226804,
+      "f1-score": 0.8459770114942529,
+      "support": 1940.0
+    },
+    "human": {
+      "precision": 0.5382113821138211,
+      "recall": 0.5092307692307693,
+      "f1-score": 0.5233201581027668,
+      "support": 650.0
+    },
+    "accuracy": 0.7671814671814672,
+    "macro avg": {
+      "precision": 0.6883461973860245,
+      "recall": 0.6814195083267248,
+      "f1-score": 0.6846485847985098,
+      "support": 2590.0
+    },
+    "weighted avg": {
+      "precision": 0.7631237694714076,
+      "recall": 0.7671814671814672,
+      "f1-score": 0.7650013533072003,
+      "support": 2590.0
+    }
+  },
+  "microsoft/mdeberta-v3-base": {
+    "ai": {
+      "precision": 0.8523985239852399,
+      "recall": 0.8335051546391753,
+      "f1-score": 0.8428459734167318,
+      "support": 1940.0
+    },
+    "human": {
+      "precision": 0.5339105339105339,
+      "recall": 0.5692307692307692,
+      "f1-score": 0.5510052122114668,
+      "support": 650.0
+    },
+    "accuracy": 0.7671814671814672,
+    "macro avg": {
+      "precision": 0.6931545289478869,
+      "recall": 0.7013679619349722,
+      "f1-score": 0.6969255928140994,
+      "support": 2590.0
+    },
+    "weighted avg": {
+      "precision": 0.7724691056267229,
+      "recall": 0.7671814671814672,
+      "f1-score": 0.7696040835389626,
+      "support": 2590.0
+    }
+  },
+  "FacebookAI/xlm-roberta-large": {
+    "ai": {
+      "precision": 0.8522319138019497,
+      "recall": 0.8561855670103092,
+      "f1-score": 0.8542041655952687,
+      "support": 1940.0
+    },
+    "human": {
+      "precision": 0.5647425897035881,
+      "recall": 0.556923076923077,
+      "f1-score": 0.5608055770720372,
+      "support": 650.0
+    },
+    "accuracy": 0.7810810810810811,
+    "macro avg": {
+      "precision": 0.7084872517527689,
+      "recall": 0.7065543219666931,
+      "f1-score": 0.7075048713336529,
+      "support": 2590.0
+    },
+    "weighted avg": {
+      "precision": 0.780082083429774,
+      "recall": 0.7810810810810811,
+      "f1-score": 0.7805713151936855,
+      "support": 2590.0
+    }
+  },
+  "gltr-gpt2-medium-lr": {
+    "ai": {
+      "precision": 0.7500967117988394,
+      "recall": 0.9994845360824742,
+      "f1-score": 0.8570165745856354,
+      "support": 1940.0
+    },
+    "human": {
+      "precision": 0.8,
+      "recall": 0.006153846153846154,
+      "f1-score": 0.012213740458015267,
+      "support": 650.0
+    },
+    "accuracy": 0.7501930501930502,
+    "macro avg": {
+      "precision": 0.7750483558994197,
+      "recall": 0.5028191911181602,
+      "f1-score": 0.43461515752182533,
+      "support": 2590.0
+    },
+    "weighted avg": {
+      "precision": 0.7626207030462349,
+      "recall": 0.7501930501930502,
+      "f1-score": 0.6450004193026418,
+      "support": 2590.0
+    }
+  },
+  "gpt2-medium-log-likelihood-min2words-dedup": {
+    "ai": {
+      "precision": 0.7843326885880078,
+      "recall": 0.8360824742268042,
+      "f1-score": 0.8093812375249501,
+      "support": 1940.0
+    },
+    "human": {
+      "precision": 0.39080459770114945,
+      "recall": 0.31384615384615383,
+      "f1-score": 0.34812286689419797,
+      "support": 650.0
+    },
+    "accuracy": 0.705019305019305,
+    "macro avg": {
+      "precision": 0.5875686431445786,
+      "recall": 0.574964314036479,
+      "f1-score": 0.578752052209574,
+      "support": 2590.0
+    },
+    "weighted avg": {
+      "precision": 0.6855708124967114,
+      "recall": 0.705019305019305,
+      "f1-score": 0.6936214147797806,
+      "support": 2590.0
+    }
+  },
+  "gpt2-medium-log-rank-min2words-dedup": {
+    "ai": {
+      "precision": 0.7912573673870335,
+      "recall": 0.8304123711340207,
+      "f1-score": 0.8103621730382293,
+      "support": 1940.0
+    },
+    "human": {
+      "precision": 0.40613718411552346,
+      "recall": 0.34615384615384615,
+      "f1-score": 0.37375415282392027,
+      "support": 650.0
+    },
+    "accuracy": 0.7088803088803088,
+    "macro avg": {
+      "precision": 0.5986972757512785,
+      "recall": 0.5882831086439334,
+      "f1-score": 0.5920581629310748,
+      "support": 2590.0
+    },
+    "weighted avg": {
+      "precision": 0.6946055839405154,
+      "recall": 0.7088803088803088,
+      "f1-score": 0.7007887316717039,
+      "support": 2590.0
+    }
+  }
+}

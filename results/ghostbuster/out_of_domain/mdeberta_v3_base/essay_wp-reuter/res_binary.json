@@ -1,0 +1,29 @@
+{
+  "microsoft/mdeberta-v3-base": {
+    "ai": {
+      "precision": 0.9748743718592965,
+      "recall": 0.97,
+      "f1-score": 0.9724310776942355,
+      "support": 200.0
+    },
+    "human": {
+      "precision": 0.9701492537313433,
+      "recall": 0.975,
+      "f1-score": 0.972568578553616,
+      "support": 200.0
+    },
+    "accuracy": 0.9725,
+    "macro avg": {
+      "precision": 0.9725118127953198,
+      "recall": 0.9724999999999999,
+      "f1-score": 0.9724998281239258,
+      "support": 400.0
+    },
+    "weighted avg": {
+      "precision": 0.97251181279532,
+      "recall": 0.9725,
+      "f1-score": 0.9724998281239258,
+      "support": 400.0
+    }
+  }
+}
